@@ -155,3 +155,7 @@ Read the matching doc before changing code in that area; code review enforces th
 - No continuously repainting animations; they peg the GPU on high-refresh displays.
 - Security matters, but do not over-index on dev-mode or maintainer-only features. Read [SECURITY.md](SECURITY.md) before auditing or triaging reports.
 - If a rule here fights the task in front of you, say so loudly and get a human sign-off before breaking it.
+
+## This fork (zulrang/t3code)
+
+- Before opening a bug issue on upstream `pingdotgg/t3code`, have the fix ready first: commit it with its test on a branch, push the branch to this fork, then open the issue and the PR from the fork together, with the PR linking the issue. If the fix isn't ready, don't file the issue; report back instead.
